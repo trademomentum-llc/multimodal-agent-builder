@@ -1,0 +1,4 @@
+---
+# Keep template scanning focused on application files, not cached scanner rules.
+ignore-paths:
+  - .config/.semgrep
